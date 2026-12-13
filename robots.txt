@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emmaevensendesignstudio.shop/sitemap.xml
